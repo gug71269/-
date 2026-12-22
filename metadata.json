@@ -1,0 +1,6 @@
+{
+  "name": "한잎 HANIP",
+  "description": "백화점 품질의 프리미엄 대과 블루베리 브랜드 한잎(HANIP) 공식 브랜딩 스토어",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
